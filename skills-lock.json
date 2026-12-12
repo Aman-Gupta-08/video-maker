@@ -1,0 +1,197 @@
+{
+  "skills": {
+    "ai-video-generation": {
+      "commit": "ca81c95c6d8ec8cf99ba5114a38b89090bcf75f9",
+      "computedHash": "b56dc538acd6d2714f1413784ac302929a042ea3bab494c050b42405a10c86ac",
+      "installMode": "copy",
+      "skillPath": "tools/video/ai-video-generation/SKILL.md",
+      "source": "inference-sh/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-brandkit": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "e7647cd6f6e20426eeafc11b737c0ff4bbcc33776efc29131b2e728500845c33",
+      "installMode": "copy",
+      "skillPath": "higgsfield-brandkit/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-faceless-video": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "95c4288e64c35e561f8bf6afea57ff52289b8da4c71a519144d9de8a4e2fa125",
+      "installMode": "copy",
+      "skillPath": "higgsfield-faceless-video/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-generate": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "20fb9cdafbea6900609e4a7f5e0091ed439ba65131dd59b915ff8202a008ca57",
+      "installMode": "copy",
+      "skillPath": "higgsfield-generate/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-marketplace-cards": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "dc920d81d0842e0f5dfb0c22ab3b96b16fb75ae62d33b1b8a3a9529d48d2af6f",
+      "installMode": "copy",
+      "skillPath": "higgsfield-marketplace-cards/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-product-photoshoot": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "cd9bf8f795be535a96852b6d5c5207ddf7238fe4ada06bb226086cac721f741a",
+      "installMode": "copy",
+      "skillPath": "higgsfield-product-photoshoot/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-soul-id": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "be1abb8875552d0e8a2aa2fb4ac9fd6a3edf55aab55ab4ceb65b611ef037ddf4",
+      "installMode": "copy",
+      "skillPath": "higgsfield-soul-id/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-video-explainer": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "22e3132222b7120768530d385d1513bf678be59677f9363a5177adbbe323a518",
+      "installMode": "copy",
+      "skillPath": "higgsfield-video-explainer/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-websites": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "03f247a262133675f6a573fb6c66f1be8950f4addde18c5fa3499c39dd32ea64",
+      "installMode": "copy",
+      "skillPath": "higgsfield-websites/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "higgsfield-youtube-thumbnail": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "e95fdabc5eb58b61ef75cc844ccde91e0162082a907d5164d260ba201cab2b71",
+      "installMode": "copy",
+      "skillPath": "higgsfield-youtube-thumbnail/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
+    "remotion-best-practices": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "f4dfae9c1b7d3ae4af86983b706fbbeb539e9b771927d86daf0541d55186135e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-captions": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "a688cbf375a867987906cf3c93383bd1a40e500573a8dc7fc8a219527418260e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-create": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "5745b817779398925339164e8ad8094087efbaa1f04045c9ac02940fe52e9d16",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-docs": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "b0bce2d12e00baeab4696619b0f5b48205e4f138518cae2147cb8a384150dede",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-elements": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "eef54a221734993ba73dd409e11e3d75fd331fc734bcb42b31d76c49d62c3578",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-elements/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-interactivity": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "b8a2ae109c87db04a4d1f4715c4b233f4cdceb7ed542dd32841a9fa904abde61",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-interactivity/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-license": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "f0f0c783fadc60e240cd5dc8ef9c02c1a448e6b84d49831b709d1cb991e14f6f",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-license/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-maps": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "08483bbaa46c7f025993f9b518e80c43fcbfd0f4f907422c6b64123e14cf9828",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-markup": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "7a2c2fae9a8ede7c5d0bc8bc7ebd52190e7ccfb4e1e3c3e2a053abddb05e788e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-multimedia": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "6f404ff1f5c8fb4bfc760cfa4a2961c472da696d7e8181c17251c024acf27445",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-render": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "5b2b927c920d6f9574d16ffce53a1d0df85b8882ac8486974ceb4e055cae5620",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-saas": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "e3336c120d2321cdd83399eaad689547f416ae8b4a7327c16933e2854b2be660",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-saas/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-studio": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "c68f2b9423f58a691bcf1d9f5bdb7d1c8d5a44ee1d85777321d0dfb00877d1c1",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    },
+    "remotion-upgrade": {
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "computedHash": "dc38202809c809b3482ee3e236e887e9d1b75224f8c3d4753387421191a27cfd",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-upgrade/SKILL.md",
+      "source": "remotion-dev/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,28 @@
+# Python / virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js / Remotion build artifacts
+node_modules/
+.next/
+remotion-studio/out/
+remotion-studio/.remotion/
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+
+# Studio runtime state & logs
+scripts/.studio_state.json
+*.log
+
+# macOS
+.DS_Store
