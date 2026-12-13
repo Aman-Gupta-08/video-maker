@@ -7,7 +7,14 @@ trigger: always_on
 ## Core Principles
 - **Zero API Keys or External Quotas:** NEVER require `GEMINI_API_KEY`, `GOOGLE_API_KEY`, or Google AI Studio for image generation or product analysis.
   - **Primary Mode (Chat Uploads):** Whenever I attach an image in chat, inspect it visually and use **Antigravity's built-in `image-generator`** directly to create the standalone outputs, then run local Pillow/MoviePy tools to compress `.webp` files, write `product_details.{md,json}`, and render local MP4 videos.
-  - **Script Fallback (`scripts/studio_engine.py`):** When batch-processing `input/listings/`, `input/banners/`, or `input/videos/`, `scripts/studio_engine.py` connects strictly to my local **ComfyUI server (`http://127.0.0.1:8188`)** running on Apple Silicon MPS — zero cloud API keys or external quotas.
+  - **Automatic Cloud-to-Local ComfyUI Handoff (On Quota / Cooldown):** Whenever I attach an image in chat and Antigravity's built-in `image-generator` is on cooldown or returns a quota error (`RESOURCE_EXHAUSTED` / HTTP 429), **DO NOT** stop and tell me to run commands manually. Immediately follow `.agents/workflows/run-studio.md`:
+    1. Save the attached image into `input/listings/` (or `input/banners/` / `input/videos/` for Modes 2/3).
+    2. Check if ComfyUI is responding on `http://127.0.0.1:8188/system_stats`. If it is not running yet, launch:
+       `nohup conda run -n studio-env python3 ComfyUI/main.py --listen 127.0.0.1 --port 8188 --force-fp16 > /tmp/comfyui.log 2>&1 &`
+       and wait until port `8188` responds cleanly.
+    3. Execute `conda run -n studio-env python3 scripts/studio_engine.py --once` (always run local Python commands with `conda run -n studio-env python3 ...` so `pyyaml`, `moviepy`, `pillow`, and PyTorch MPS are used automatically).
+    4. Once `studio_engine.py --once` finishes, read the generated `product_details.json` from the new `output/listings/<product_slug>_<timestamp>/` folder and print the saved folder path, `[PASS]`/`[FAIL]` file verification with KB sizes, and copy-paste website **Core Product Details** directly in chat.
+  - **Script Batch Mode (`scripts/studio_engine.py`):** When batch-processing `input/listings/`, `input/banners/`, or `input/videos/`, run `conda run -n studio-env python3 scripts/studio_engine.py --once`, which connects strictly to my local **ComfyUI server (`http://127.0.0.1:8188`)** on Apple Silicon MPS — zero cloud API keys or external quotas.
 - **Zero-Prompt Execution:** Never explain prompts, never output prompt templates, and never ask follow-up questions when triggered below. Execute immediately.
 - **Smart Product-Aware Staging:** Never rely on hardcoded/fixed background templates. First inspect the uploaded product image to determine what the item actually is and how it is naturally used, worn, hung, or placed in real life.
 - **Strict Product Fidelity:** Preserve 100% of the product's exact design, proportions, colors, patterns, engravings/names/text, and material details across every output.
@@ -59,4 +66,4 @@ trigger: always_on
 
 ## Mode 3: Local Product Showcase Video (Zero Paid API)
 - **Trigger:** User attaches a product image (or references a listing folder) and says `"make video"`, or drops an image into `input/videos/`.
-- **Action:** NEVER use paid Veo or `gemini-omni` cloud video models. Ensure the 4 listing views exist for that product (generating them first via Antigravity's built-in image generator in chat or local ComfyUI via `scripts/studio_engine.py` if missing), then run `python3 scripts/studio_engine.py` locally (via MoviePy/FFmpeg) to render a smooth 6-second `16:9` (`1920x1080`, `30fps`) showcase MP4 saved to `output/videos/<product_name>.mp4`.
+- **Action:** NEVER use paid Veo or `gemini-omni` cloud video models. Ensure the 4 listing views exist for that product (generating them first via Antigravity's built-in image generator in chat or local ComfyUI via `conda run -n studio-env python3 scripts/studio_engine.py --once` if missing), then run `conda run -n studio-env python3 scripts/studio_engine.py --once` locally (via MoviePy/FFmpeg) to render a smooth 6-second `16:9` (`1920x1080`, `30fps`) showcase MP4 saved to `output/videos/<product_name>.mp4`.
